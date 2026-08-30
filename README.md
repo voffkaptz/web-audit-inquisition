@@ -1,6 +1,7 @@
 # 🔍 Web Audit Inquisition v2.0
+## Claude Skill for Comprehensive Web Auditing
 
-A comprehensive full-stack web auditing system that evaluates websites across 7 key dimensions: Performance, Design, Code Quality, SEO, Competitive Analysis, PWA, and GDPR Compliance.
+A comprehensive full-stack web auditing skill for Claude that evaluates websites across 7 key dimensions: Performance, Design, Code Quality, SEO, Competitive Analysis, PWA, and GDPR Compliance.
 
 ## ✨ What's Included
 
@@ -50,24 +51,35 @@ Use this repository as a reference for auditing frameworks and methodology witho
 
 ## 🚀 Quick Start
 
+### How to Use in Claude
+
+Simply ask Claude to run an audit using one of these prompts:
+
 ### Option 1: Fast Audit (5 minutes)
 ```
-"Audit: https://example.com"
+"Инквизиция: https://example.com"
 ```
-Get an overall score and key metrics.
+Get an overall score and key metrics from Claude.
 
 ### Option 2: Full Audit (20 minutes)
 ```
-"Full inquisition:
+"Полная инквизиция:
 - URL: https://example.com
 - Code: github.com/myteam/project
 - Stack: React 18 + Node.js + PostgreSQL
 "
 ```
-Detailed scoring for all 7 areas + Top 10 recommendations.
+Claude provides detailed scoring for all 7 areas + Top 10 recommendations.
 
 ### Option 3: Advanced with Custom Weights (30 minutes)
-Specify priority areas and get a customized audit with competitive analysis.
+```
+"Инквизиция перед лаунчем:
+- URL + код
+- Weight profile: e-commerce
+- Competitors: [3 names]
+"
+```
+Claude applies your custom weights and competitive analysis.
 
 ## 📚 Documentation
 
