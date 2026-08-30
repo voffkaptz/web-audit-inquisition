@@ -13,6 +13,41 @@ A comprehensive full-stack web auditing system that evaluates websites across 7 
 - 📱 **PWA** — Installation, Offline, Service Worker, Advanced Features
 - 🔐 **Compliance** — GDPR, Analytics Safety, Data Protection
 
+## 📦 Installation & Setup
+
+### Prerequisites
+- Claude account (at claude.ai or Claude Code)
+- Access to websites to audit (URLs)
+- For competitive analysis: competitor website URLs
+- For code audits: GitHub repository access (optional)
+
+### Method 1: Direct Use (Recommended)
+
+1. **Clone the repository:**
+   ```bash
+   git clone https://github.com/voffkaptz/web-audit-inquisition.git
+   cd web-audit-inquisition
+   ```
+
+2. **Reference the documentation:**
+   - Start with [INQUISITION-README-v2.md](INQUISITION-README-v2.md) for full guide
+   - Use [inquisition-SKILL.md](inquisition-SKILL.md) for core functionality
+
+3. **Start an audit:**
+   - Open Claude Code or Claude.ai
+   - Share the URL of your website or project
+   - Ask for an audit using examples from the documentation
+
+### Method 2: As a Claude Skill
+
+1. Import the skill files into Claude Code
+2. Reference the skill in your Claude sessions
+3. Use the inquisition framework for automated audits
+
+### Method 3: Standalone Documentation
+
+Use this repository as a reference for auditing frameworks and methodology without code integration.
+
 ## 🚀 Quick Start
 
 ### Option 1: Fast Audit (5 minutes)
